@@ -83,3 +83,5 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 
 📄 License
 This project is licensed under the MIT License.
+[Watch Demo Video](Diabetes_Prediction_Web_App_Video.mp4)
+
